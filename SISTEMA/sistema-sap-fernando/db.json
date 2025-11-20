@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@empresa.com",
+      "password": "admin123",
+      "name": "Administrador"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Martelo cabeça aço cabo madeira",
+      "category": "Ferramenta de impacto",
+      "headMaterial": "Aço",
+      "handleMaterial": "Madeira",
+      "size": "25 cm",
+      "weight": 0.5,
+      "quantity": 16,
+      "minStock": 5
+    },
+    {
+      "id": 2,
+      "name": "Chave de fenda ponta imantada",
+      "category": "Ferramenta de aperto",
+      "headMaterial": "Aço",
+      "handleMaterial": "Plástico",
+      "size": "PH2",
+      "weight": 0.2,
+      "quantity": 8,
+      "minStock": 10
+    },
+    {
+      "id": 3,
+      "name": "Chave de fenda isolada 1000V",
+      "category": "Ferramenta de aperto",
+      "headMaterial": "Aço",
+      "handleMaterial": "Isolante",
+      "size": "3/16",
+      "weight": 0.18,
+      "quantity": 15,
+      "minStock": 5
+    }
+  ],
+  "movements": [
+    {
+      "id": 1,
+      "productId": 1,
+      "type": "entry",
+      "quantity": 10,
+      "date": "2025-11-18T10:00:00.000Z",
+      "user": "admin@empresa.com",
+      "previousQuantity": 10,
+      "newQuantity": 20
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "type": "exit",
+      "quantity": 4,
+      "date": "2025-11-18T11:00:00.000Z",
+      "user": "admin@empresa.com",
+      "previousQuantity": 12,
+      "newQuantity": 8
+    },
+    {
+      "id": 3,
+      "productId": 1,
+      "type": "exit",
+      "quantity": 4,
+      "date": "2025-11-20T22:45:00.000Z",
+      "user": "admin@empresa.com",
+      "previousQuantity": 20,
+      "newQuantity": 16
+    }
+  ]
+}
